@@ -1,0 +1,10 @@
+/* Lichtung (FIKTIVE DEMO-MARKE) · im Format der Markenwerkstatt */
+:root {
+  --color-primary: #1F4D3A;
+  --color-secondary: #C8A24A;
+  --color-background: #F5F1E8;
+  --color-accent: #B5452C;
+  --color-text: #1B1B18;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "Atkinson Hyperlegible", system-ui, sans-serif;
+}
