@@ -1,0 +1,52 @@
+[
+ {
+  "id": 1,
+  "name": "Telegrow Pro-Veg 300W Full Spectrum LED",
+  "category": "LED & Tech",
+  "price": 349.99,
+  "stock": 14,
+  "description": "Hochleistungs-LED mit dimmbarem Spektrum und passivem Kühlsystem. Perfekt für vegetative Phasen und dichte Blütenbildung. Kompatibel mit NodeSync G2.",
+  "image_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuAKmvE0SNiVlyqONMlc4UfPqm2LmQlgGVwyy4ktZuiUuiXpK8sbTLpPXlpDKzWK7NRHum0Tu84UyiwA_ME7pyMQ7hy1bePMB8ru_-gE8va8M9E0KLzIvk4zdlXXoHQetxvP_z1fX0OWhRzWyBukLLQCAwhkAgOhinjGNgwFOV_4f2h4TvnDDFK0FQA93WPTOGhixv2t-5_b65HJFH2lmNCrNoaD_T1QRdFjXaESlnEfMcwX4Y9hhzjwsBpDaUEWGDy0eckASBHk9DE",
+  "features": "300W Leistungsaufnahme,Samsung LM301B Dioden,Integrierte Zeitschaltuhr,Daisy-Chain fähig"
+ },
+ {
+  "id": 2,
+  "name": "Smart CO2 Dosierventil V2",
+  "category": "LED & Tech",
+  "price": 129.95,
+  "stock": 8,
+  "description": "Präzises Magnetventil für CO2-Flaschen mit integriertem NDIR-Infrarotsensor. Ermöglicht vollautomatisierte Gasanreicherung über Home Assistant.",
+  "image_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuCVUYGB0KcXcEoU_3kN_3GDLeoTTfuHbGNdBPILR3wBGvoJnCUdkGEoUWiDtFhQqZitfKCOSIf1OcE8qSM1K01nfRapvSHZLaug4Cd6jshUL2umSXSZ5MSrejha2azdzMb6Wk44BzW81ocLXzpVPG3RdLPBnUlsT5A3KGmyTLLngX-KcpYnGoZXXuSPCJoDX-proRg4VDiGBYIMBhBZj1mTbP0YCvszJo1cf3olInKyMC8tdCEazIOf0FWNVNtPjoNB2Fg4hJOkFsA",
+  "features": "NDIR Infrarotsensor,0-2000 ppm Regelbereich,12V Magnetventil,Kombinierbar mit Home Assistant"
+ },
+ {
+  "id": 3,
+  "name": "Organischer Premium-Dünger Starter-Pack",
+  "category": "Nutrients",
+  "price": 49.99,
+  "stock": 45,
+  "description": "100% biologischer Volldünger auf Algen- und Humusbasis. Enthält Mykorrhiza-Pilze zur maximalen Wurzelaktivierung und Nährstoffaufnahme.",
+  "image_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuAa8_IMHQOmstSQrl5s7um-6BBgLWnvsejvZJA7EhYMIcbwXQbKfpQ_zxxl_alOhWL2h8VF932PwscudRJRHvh1CxIY7pLfNl0o1R_rv7Js4NuNwegw4KbzoZwLzvEZj8mfcUzMbbgwUVn0NKj6zDRYeIVEdJ2dE0SBrzbyqE2ObiULHNvPMpD5-qka4U3dJlLCRY63NnHRnkWLiYy75o-bJpF48Gfj_MIQbzgUBPm0k0pyfcOARWG1R-qpaE-9i4AY7hwHltghjJs",
+  "features": "100% Organisch (Bio-Zertifiziert),Inklusive Aminosäuren und Spurenelemente,2x 500ml Flaschen (Grow + Bloom),Optimiert pH-Wert Pufferung"
+ },
+ {
+  "id": 4,
+  "name": "Gorilla Gland Auto (3er Pack)",
+  "category": "Seeds",
+  "price": 29.5,
+  "stock": 120,
+  "description": "Autoflowering Premium-Samen der Spitzenklasse. Erreicht unter Optimalbedingungen bis zu 27% THC. Extrem widerstandsfähig gegen Temperaturfehler.",
+  "image_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuAL6iACA7fADo2WIUeCsdjlIR3sP4g7nXbw1e0IPzeOnXbJXTmSHpQfsq4jXek3VKexTF-9Xng6ZzBTyIz2OnAoDXvb4VYZU603QU17d4_kkZe-K7m1NA_CGMt6nfDVyNgYRisc4AEXcsa9_rn0tHBHUMPxKiEQXCyald5IqQ0j3Mz31FOIWB2O-8V40ChlSI1NM-JhKuQRcYZG5TqS6PvgYT73n6IttrgNVk9ByM5jX4oFMx8Wgiz69Fg88vQZPm-7NlIH09xNAiE",
+  "features": "70 Tage Lebenszyklus,Bis zu 550g/m² Ertrag,Anfängerfreundlich,THC: 24 - 27%"
+ },
+ {
+  "id": 5,
+  "name": "Aktivkohlefilter CleanAir Pro 125mm",
+  "category": "LED & Tech",
+  "price": 79.0,
+  "stock": 22,
+  "description": "Hochverdichtetes Aktivkohlebett zur restlosen Eliminierung aller störenden Gerüche. Extrem langlebig mit vorinstalliertem Vlies-Vorfilter.",
+  "image_url": "https://lh3.googleusercontent.com/aida-public/AB6AXuCMpIguOW_JNe9c_pRiwIwdQRhY05kLIyxCXSSbCdJJ50ndFQ5WkH36mfQUIFtvIzhbiexQHUvu_TYTa8MnMfp-mq6Io6uGFgAxP51PGreWWzxoJv6bvLTUkrAcN8VGbD9cwf9XJDAqZ2MQGBgxKqTbGGHktg-5rdUGgN9itcUqM_S1lhCjkvA0Xu6O9uLuNTr0ZOuFvtPtXB_Z4KPkT81pnMtiSJjRjLZYaor_sR66tlACmVJMtRDYYjfQCF_ggMlkGfHY9lAC72A",
+  "features": "125mm Anschlussflansch,Bis zu 450 m³/h Luftstrom,RC412 Premium-Aktivkoh,Inkl. elastischer Aufhängebänder"
+ }
+]

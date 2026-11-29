@@ -1,0 +1,30 @@
+[
+ {
+  "id": "g1",
+  "title": "Woche 3 Blüte",
+  "strain": "Amazing Haze",
+  "node": "Zelt 1",
+  "day": 38,
+  "height": 74,
+  "fertilizer": "Blüte A+B, 1,2 ml/l",
+  "timestamp": "2026-11-27T19:10:00Z",
+  "imgUrl": "",
+  "pH": 6.1,
+  "ec": 1.6,
+  "phase": "Flowering"
+ },
+ {
+  "id": "g2",
+  "title": "Umgetopft",
+  "strain": "The Loudest",
+  "node": "Anzucht",
+  "day": 12,
+  "height": 18,
+  "fertilizer": "nur Wasser",
+  "timestamp": "2026-11-24T09:30:00Z",
+  "imgUrl": "",
+  "pH": 6.3,
+  "ec": 0.4,
+  "phase": "Vegetative"
+ }
+]

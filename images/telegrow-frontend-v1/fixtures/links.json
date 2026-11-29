@@ -1,0 +1,767 @@
+[
+ {
+  "category": "Genetics & Seed Drops",
+  "links": [
+   {
+    "name": "OpenGrowBox Website",
+    "url": "https://opengrowbox.net",
+    "description": null
+   },
+   {
+    "name": "OpenGrowBox GitHub",
+    "url": "https://github.com/OpenGrow-Box",
+    "description": null
+   },
+   {
+    "name": "OpenGrowBox Home Assistant Thread",
+    "url": "https://community.home-assistant.io/t/opengrowbox-free-open-source-smart-grow-automation-for-home-assistant/1000454",
+    "description": null
+   },
+   {
+    "name": "Terpy Seeds Drops",
+    "url": "https://terpyseeds.com/drops/",
+    "description": null
+   },
+   {
+    "name": "House of Seeds",
+    "url": "https://house-of-seeds.de/",
+    "description": null
+   },
+   {
+    "name": "Archive Seed Bank",
+    "url": "https://archiveportland.com",
+    "description": null
+   },
+   {
+    "name": "Compound Genetics",
+    "url": "https://compound-genetics.com",
+    "description": null
+   },
+   {
+    "name": "Raw Genetics",
+    "url": "https://rawgenetics.io",
+    "description": null
+   },
+   {
+    "name": "Seed Junky Genetics",
+    "url": "https://seedjunky.com",
+    "description": null
+   },
+   {
+    "name": "Bloom Seed Co",
+    "url": "https://bloomseeds.farm",
+    "description": null
+   },
+   {
+    "name": "Solfire Gardens",
+    "url": "https://solfiregardens.com",
+    "description": null
+   },
+   {
+    "name": "Exotic Genetix",
+    "url": "https://www.exoticgenetix.com",
+    "description": null
+   },
+   {
+    "name": "Growers Choice",
+    "url": "https://www.growerschoice.nl/de/",
+    "description": null
+   }
+  ]
+ },
+ {
+  "category": "Grow Reports & Communities",
+  "links": [
+   {
+    "name": "GrowDiaries",
+    "url": "https://growdiaries.com",
+    "description": null
+   },
+   {
+    "name": "Overgrow Forum",
+    "url": "https://overgrow.com",
+    "description": null
+   },
+   {
+    "name": "THCFarmer",
+    "url": "https://www.thcfarmer.com",
+    "description": null
+   },
+   {
+    "name": "ICMag Archive",
+    "url": "https://www.icmag.com",
+    "description": null
+   },
+   {
+    "name": "Microgrowery Reddit",
+    "url": "https://reddit.com/r/microgrowery",
+    "description": null
+   },
+   {
+    "name": "Cannabiscultivation Reddit",
+    "url": "https://reddit.com/r/cannabiscultivation",
+    "description": null
+   },
+   {
+    "name": "Coffeeshop Direct",
+    "url": "https://www.coffeeshopdirect.com",
+    "description": null
+   }
+  ]
+ },
+ {
+  "category": "Science & Breeding",
+  "links": [
+   {
+    "name": "DeBacco University",
+    "url": "https://www.youtube.com/@DeBaccoUniversity",
+    "description": null
+   },
+   {
+    "name": "KIS Organics Podcast",
+    "url": "https://www.kisorganics.com/pages/podcast",
+    "description": null
+   },
+   {
+    "name": "MIGRO Research",
+    "url": "https://migrolight.com/blogs/grow-light-news",
+    "description": null
+   },
+   {
+    "name": "BuildASoil",
+    "url": "https://buildasoil.com",
+    "description": null
+   },
+   {
+    "name": "PubMed Cannabis Search",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/?term=cannabis+cultivation",
+    "description": null
+   },
+   {
+    "name": "Google Scholar Cannabis Genetics",
+    "url": "https://scholar.google.com/scholar?q=cannabis+genetics",
+    "description": null
+   },
+   {
+    "name": "Cannabis Research NLP Dataset (Kaggle)",
+    "url": "https://www.kaggle.com/datasets/gustavospalencia/cannabis-research-nlp-dataset",
+    "description": null
+   },
+   {
+    "name": "Papers With Code Cannabis Search",
+    "url": "https://paperswithcode.com/search?q=cannabis",
+    "description": null
+   },
+   {
+    "name": "Google Dataset Search Cannabis",
+    "url": "https://datasetsearch.research.google.com/search?query=cannabis",
+    "description": null
+   },
+   {
+    "name": "StrainCompass API (65.000+ Strains)",
+    "url": "https://www.straincompass.com/api-docs",
+    "description": null
+   },
+   {
+    "name": "Open Cannabis API (Otreeba)",
+    "url": "https://otreeba.com/",
+    "description": null
+   }
+  ]
+ },
+ {
+  "category": "Hash, Rosin & Extraction",
+  "links": [
+   {
+    "name": "Trichoholics",
+    "url": "https://trichoholics.com",
+    "description": null
+   },
+   {
+    "name": "Frenchy Cannoli Archive",
+    "url": "https://frenchycannoli.com",
+    "description": null
+   },
+   {
+    "name": "The Press Club",
+    "url": "https://thepressclub.co",
+    "description": null
+   },
+   {
+    "name": "PurePressure Blog",
+    "url": "https://gopurepressure.com/blogs/solventless-processing",
+    "description": null
+   },
+   {
+    "name": "Hashtek",
+    "url": "https://hashtek.ca",
+    "description": null
+   },
+   {
+    "name": "Frenchy Cannoli DIY",
+    "url": "https://frenchycannoli.com/diy",
+    "description": "Eiswasser-Extraktion, Heißpressen & Reifungsforschung"
+   },
+   {
+    "name": "Pollinator Amsterdam",
+    "url": "https://pollinator.nl/",
+    "description": "Mechanische Trocken- & Nass-Separation"
+   },
+   {
+    "name": "Rosin Technologies",
+    "url": "https://www.rosintechnologies.com/",
+    "description": "Hochdruck-Thermo-Extraktion"
+   },
+   {
+    "name": "RosinTEK",
+    "url": "https://rosin-tek.com/",
+    "description": "Industrielle hydraulische Pressung"
+   },
+   {
+    "name": "Lowtemp Industries",
+    "url": "https://www.lowtemp-plates.com/",
+    "description": "Skalierte lösungsmittelfreie Systeme"
+   },
+   {
+    "name": "Future4200 Forum",
+    "url": "https://future4200.com/",
+    "description": "Extraktionstechnologie & chemische Veredelung"
+   }
+  ]
+ },
+ {
+  "category": "Automation & Smart Grow",
+  "links": [
+   {
+    "name": "GanjOS Open Source",
+    "url": "https://www.ganjos.io/open-source/",
+    "description": null
+   },
+   {
+    "name": "Home Assistant",
+    "url": "https://www.home-assistant.io/",
+    "description": null
+   },
+   {
+    "name": "ESPHome",
+    "url": "https://esphome.io/",
+    "description": null
+   },
+   {
+    "name": "Frigate NVR",
+    "url": "https://frigate.video/",
+    "description": null
+   },
+   {
+    "name": "ComfyUI",
+    "url": "https://github.com/comfyanonymous/ComfyUI",
+    "description": null
+   },
+   {
+    "name": "CresControl",
+    "url": "https://www.crescontrol.com/",
+    "description": null
+   },
+   {
+    "name": "ESPHome Projects Repository",
+    "url": "https://github.com/esphome/esphome",
+    "description": null
+   },
+   {
+    "name": "Home Assistant Community Forum",
+    "url": "https://community.home-assistant.io/",
+    "description": null
+   },
+   {
+    "name": "ESPHome Forum",
+    "url": "https://community.home-assistant.io/c/esphome/172",
+    "description": null
+   },
+   {
+    "name": "Overgrow Forum",
+    "url": "https://overgrow.com/",
+    "description": null
+   },
+   {
+    "name": "THCFarmer Forum",
+    "url": "https://www.thcfarmer.com/",
+    "description": null
+   },
+   {
+    "name": "r/HomeAssistant Reddit",
+    "url": "https://www.reddit.com/r/homeassistant/",
+    "description": null
+   },
+   {
+    "name": "r/microgrowery Reddit",
+    "url": "https://www.reddit.com/r/microgrowery/",
+    "description": null
+   },
+   {
+    "name": "Home Assistant",
+    "url": "https://www.home-assistant.io",
+    "description": null
+   },
+   {
+    "name": "ESPHome",
+    "url": "https://esphome.io",
+    "description": null
+   },
+   {
+    "name": "Frigate NVR AI",
+    "url": "https://frigate.video",
+    "description": null
+   },
+   {
+    "name": "MQTT",
+    "url": "https://mqtt.org",
+    "description": null
+   },
+   {
+    "name": "Node-RED",
+    "url": "https://nodered.org",
+    "description": null
+   },
+   {
+    "name": "CresControl",
+    "url": "https://www.crescontrol.com",
+    "description": null
+   },
+   {
+    "name": "OpenMinder Project",
+    "url": "https://github.com/topics/grow-controller",
+    "description": null
+   }
+  ]
+ },
+ {
+  "category": "Hardware & LEDs",
+  "links": [
+   {
+    "name": "AC Infinity",
+    "url": "https://acinfinity.com",
+    "description": null
+   },
+   {
+    "name": "Grandmaster LEDs",
+    "url": "https://grandmasterleds.com",
+    "description": null
+   },
+   {
+    "name": "Fluence Bioengineering",
+    "url": "https://fluence.science",
+    "description": null
+   },
+   {
+    "name": "Photontek",
+    "url": "https://photontek-lighting.com",
+    "description": null
+   },
+   {
+    "name": "Mammoth Lighting",
+    "url": "https://mammothlighting.com",
+    "description": null
+   },
+   {
+    "name": "Sanlight",
+    "url": "https://www.sanlight.com",
+    "description": null
+   },
+   {
+    "name": "Wolke Growshop",
+    "url": "https://wolke-growshop.de",
+    "description": null
+   }
+  ]
+ },
+ {
+  "category": "Data, Strains & Genomes",
+  "links": [
+   {
+    "name": "CannabisGDB",
+    "url": "https://cannabisgdb.cn",
+    "description": null
+   },
+   {
+    "name": "CannSeek Database",
+    "url": "https://cannseek.org",
+    "description": null
+   },
+   {
+    "name": "NCBI Cannabis Genomes",
+    "url": "https://www.ncbi.nlm.nih.gov/datasets",
+    "description": null
+   },
+   {
+    "name": "USDA Germplasm Database",
+    "url": "https://npgsweb.ars-grin.gov",
+    "description": null
+   },
+   {
+    "name": "SeedFinder Archive",
+    "url": "https://seedfinder.eu",
+    "description": null
+   },
+   {
+    "name": "Leafly Strain Explorer",
+    "url": "https://leafly.com/strains",
+    "description": null
+   },
+   {
+    "name": "AllBud Strain Database",
+    "url": "https://allbud.com/marijuana-strains",
+    "description": null
+   },
+   {
+    "name": "Hytiva Strains",
+    "url": "https://hytiva.com/strains",
+    "description": null
+   },
+   {
+    "name": "COCONUT Natural Products Database",
+    "url": "https://coconut.naturalproducts.net",
+    "description": null
+   },
+   {
+    "name": "PubChem Terpenes",
+    "url": "https://pubchem.ncbi.nlm.nih.gov",
+    "description": null
+   },
+   {
+    "name": "NIH ChemSpider",
+    "url": "https://www.chemspider.com",
+    "description": null
+   }
+  ]
+ },
+ {
+  "category": "Genetics & Breeders",
+  "links": [
+   {
+    "name": "Archive Seed Bank",
+    "url": "https://archiveseedbank.com/",
+    "description": "Phänotypen-Selektion & Kreuzung robuster US-Hybride"
+   },
+   {
+    "name": "Serious Seeds",
+    "url": "https://www.seriousseeds.com/",
+    "description": "Homogene F1-Kreuzungen mit Keimgarantie"
+   },
+   {
+    "name": "DNA Genetics",
+    "url": "https://www.dnagenetics.eu/",
+    "description": "Selektionszucht & pharmakologische Optimierung"
+   },
+   {
+    "name": "Humboldt Seed Company",
+    "url": "https://humboldtseedcompany.com/",
+    "description": "Großskalige Phänotypen-Jagden, Triploidie-Forschung"
+   },
+   {
+    "name": "Phylos Bioscience",
+    "url": "https://phylos.bio/",
+    "description": "Markergestützte Selektion (MAS), markerunterstützte F1-Veredelung"
+   },
+   {
+    "name": "Kannapedia (MGC)",
+    "url": "https://kannapedia.net/",
+    "description": "Genom-Sequenzierung (StrainSEEK-V3/WGS)"
+   },
+   {
+    "name": "Growroom21 Seedfinder",
+    "url": "https://www.growroom21.com/seedfinder/",
+    "description": "Relationale Ahnenforschung & Stammbaum-Analysen"
+   }
+  ]
+ },
+ {
+  "category": "Open Data & Datasets",
+  "links": [
+   {
+    "name": "Cannlytics Cannabis Results",
+    "url": "https://huggingface.co/datasets/cannlytics/cannabis_results",
+    "description": "> 995.000 COAs aus 14 US-Staaten; Cannabinoide, Terpene, Pestizide, Schwermetalle, Mykotoxine"
+   },
+   {
+    "name": "Open Cannabis Project (OCP)",
+    "url": "https://www.kaggle.com/datasets/ostaski/ocp-dataset",
+    "description": "Chemische Profile (Cascadia) und genetische Profile (Phylos) von Referenzsorten"
+   },
+   {
+    "name": "Kushy Cannabis Dataset",
+    "url": "https://github.com/kushyapp/cannabis-dataset",
+    "description": "Systematisches Verzeichnis von Marken, Shops, Produkten und historischen Laborwerten"
+   },
+   {
+    "name": "Grow Data (Wikileaf Scraping)",
+    "url": "https://github.com/Shannon-Goddard/grow_data",
+    "description": "> 2.793 eindeutige Sortenprofile mit THC/CBD-Durchschnittswerten und Wuchscharakteristika"
+   },
+   {
+    "name": "Cannabis Research NLP Dataset",
+    "url": "https://www.kaggle.com/datasets/gustavospalencia/cannabis-research-nlp-dataset",
+    "description": "> 12.293 wissenschaftliche Publikationen; KI-gestützte Klassifizierung nach Wirkungstyp"
+   },
+   {
+    "name": "CannabisGDB",
+    "url": "https://gdb.supercann.net",
+    "description": "Integrierte funktionelle Genomdatenbank; 8 Chromosomen-Level-Assemblies"
+   },
+   {
+    "name": "The Cannabis Compound Database",
+    "url": "https://cannabisdatabase.ca",
+    "description": "6.172 chemische Inhaltsstoffe, Konzentrationen in 115 Sorten, physiologische Effekte"
+   },
+   {
+    "name": "Cannabis Genomes Project",
+    "url": "https://www.kaggle.com/datasets/bigquery/genomics-cannabis",
+    "description": "Hochtiefen-Sequenzierungsdaten (Illumina-Alignments an MNPR01-Referenz)"
+   },
+   {
+    "name": "Medicinal Genomics (Kannapedia)",
+    "url": "https://kannapedia.net/",
+    "description": "Sequenzierungsdaten, Genotypen-Berichte und blockchain-gesicherte Herkunftsnachweise9."
+   },
+   {
+    "name": "Phylos Bioscience Galaxy",
+    "url": "https://phylos.bio/search",
+    "description": "Globale Gendatenbank mit Proben aus über 80 Ländern zur evolutionären Zuordnung85."
+   },
+   {
+    "name": "Hugging Face Cannabis Tests",
+    "url": "https://docs.cannlytics.com/datasets/cannabis_tests/readme/",
+    "description": "Raw Garden-Labortests und standardisierte COA-Extraktionen über den CoADoc-Parser82."
+   }
+  ]
+ },
+ {
+  "category": "Events, CSCs & Compliance",
+  "links": [
+   {
+    "name": "Die Hanf-App",
+    "url": "https://diehanfapp.de/",
+    "description": "CSC-Software (Mitglieder- & Warenwirtschaft, Track-and-Trace)"
+   },
+   {
+    "name": "Cannanas",
+    "url": "https://cannanas.club/",
+    "description": "Cloud-basiertes CSC-SaaS, OpenAPI-Schnittstelle"
+   },
+   {
+    "name": "Cannaflow",
+    "url": "https://cannaflow.de/",
+    "description": "Compliance-Management, B2B- & CSC-Verwaltung"
+   },
+   {
+    "name": "CannaSocialClub",
+    "url": "https://www.cannasocialclub.de/",
+    "description": "Nationales Anbauvereinigungs-Verzeichnis"
+   },
+   {
+    "name": "CSC Maps",
+    "url": "https://csc-maps.de/",
+    "description": "Verzeichnis & Community-Plattform"
+   },
+   {
+    "name": "Mary Jane Berlin",
+    "url": "https://maryjane-berlin.com/en/info-location",
+    "description": "Europas führende Messe & Festival"
+   },
+   {
+    "name": "CannaTrade Zürich",
+    "url": "https://www.cannatrade.ch/",
+    "description": "Hanfmesse & Festival (25 Jahre)"
+   },
+   {
+    "name": "ICBC Berlin",
+    "url": "https://internationalcbc.com/",
+    "description": "Reine B2B-Fachkonferenz"
+   },
+   {
+    "name": "Cannafest Prag",
+    "url": "https://www.cannafest.com/en/",
+    "description": "Internationale Fachmesse"
+   },
+   {
+    "name": "Cannaflow",
+    "url": "https://cannaflow.de/cannabis-social-club-software",
+    "description": "In enger Kooperation mit Rechtsexperten entwickelte CSC-Verwaltungsplattform74."
+   },
+   {
+    "name": "OMR Reviews CSC Software",
+    "url": "https://omr.com/de/reviews/category/cannabis-social-club",
+    "description": "Unabhängiges Bewertungsportal zur softwaregestützten Clubverwaltung76."
+   },
+   {
+    "name": "Deutscher Hanfverband (DHV)",
+    "url": "https://hanfverband.de/",
+    "description": "Bundesweite politische Interessenvertretung und Beratungsnetzwerk für Konsumenten und CSCs2."
+   }
+  ]
+ },
+ {
+  "category": "Seed Banks & Genetics",
+  "links": [
+   {
+    "name": "Phylos Bioscience",
+    "url": "https://seeds.phylos.bio/",
+    "description": "Datengetriebene Pflanzenzüchtung, Marker-gestützte Selektion und F1-Hybrid-Samen12."
+   },
+   {
+    "name": "Humboldt Seed Company",
+    "url": "https://humboldtseedcompany.es/de/",
+    "description": "Zertifizierte kalifornische Genetik, großflächige Phänotyp-Jagden und triploide Innovationen14."
+   },
+   {
+    "name": "Humboldt Seed Organization",
+    "url": "https://www.humboldtseeds.at/",
+    "description": "Europäischer Ableger mit Fokus auf ertragreiche US-Genetik und schnelle Blütezyklen24."
+   },
+   {
+    "name": "Archive Seed Bank",
+    "url": "https://archiveseedbank.com/",
+    "description": "Erhalt und Weiterentwicklung seltener, hochpotenter US-Kultivare mit komplexen Terpenen25."
+   },
+   {
+    "name": "Serious Seeds",
+    "url": "https://www.seriousseeds.com/",
+    "description": "Homogene, preisgekrönte Klassiker und lückenlose Chargenverfolgung zum Plagiatschutz26."
+   },
+   {
+    "name": "DNA Genetics",
+    "url": "https://www.dnagenetics.eu/seeds.html",
+    "description": "Selektion von Elite-Klonen und medizinisch relevanten Terpen- und Cannabinoidprofilen4."
+   },
+   {
+    "name": "Royal Queen Seeds",
+    "url": "https://www.royalqueenseeds.de/cannabis-seedfinder",
+    "description": "Etablierte europäische Plattform mit interaktivem, bedarfsbasiertem Selektionsalgorithmus31."
+   },
+   {
+    "name": "Zamnesia",
+    "url": "https://www.zamnesia.de/cannabis-seedfinder",
+    "description": "Führender digitaler Distributor und Großhandelspartner für europäische Einzelhändler21."
+   },
+   {
+    "name": "Growroom",
+    "url": "https://www.growroom21.com/seedfinder/",
+    "description": "Umfassender digitaler Aggregator und Datenbank zur Sortenidentifikation im Grow-Segment20."
+   }
+  ]
+ },
+ {
+  "category": "Medical Flower & Pharmacy",
+  "links": [
+   {
+    "name": "Demecan",
+    "url": "https://www.demecan.de/",
+    "description": "Vollständig integrierte deutsche Produktion sowie globaler Import nach strengen GMP-Richtlinien38."
+   },
+   {
+    "name": "Cantourage",
+    "url": "https://www.cantourage.com/",
+    "description": "Offene B2B-Importplattform zur Erschließung globaler Bezugsquellen für den europäischen Markt33."
+   },
+   {
+    "name": "Tilray Medical",
+    "url": "https://tilraymedical.de/",
+    "description": "Eines der weltweit größten Produktionsnetzwerke mit starker wissenschaftlicher Begleitforschung37."
+   },
+   {
+    "name": "Bedrocan",
+    "url": "https://bedrocan.com/de/",
+    "description": "Pionier der GMP-konformen medizinischen Cannabis-Standardisierung im staatlichen Auftrag35."
+   },
+   {
+    "name": "The CBD Wholesaler",
+    "url": "https://thewholesalercbd.com/",
+    "description": "Großhandelsplattform für den europäischen B2B-Nutzhanf- und CBD-Markt41."
+   },
+   {
+    "name": "Weed.de Strainsuche",
+    "url": "https://www.weed.de/strainsuche",
+    "description": "Medizinisches Sortenverzeichnis und Echtzeit-Bestandsprüfung für den Apothekenbezug42."
+   }
+  ]
+ },
+ {
+  "category": "Hash & Rosin Equipment",
+  "links": [
+   {
+    "name": "710 Labs",
+    "url": "https://710labs.com/thelist",
+    "description": "Handwerklich kultivierte Blüten, Premium Live Rosin, Persy-Konzentrate und Vape-Pens50."
+   },
+   {
+    "name": "Pollinator Company (Mila Jansen)",
+    "url": "https://pollinator.nl/",
+    "description": "Erfinderin des automatisierten Dry-Sifting und der nassmechanischen Trichom-Separation45."
+   },
+   {
+    "name": "Lowtemp Industries",
+    "url": "https://www.lowtemp-plates.com/",
+    "description": "Professionelle Ausrüstung für lösungsmittelfreie Extraktionslabore18."
+   },
+   {
+    "name": "Rosin Technologies",
+    "url": "https://www.rosintechnologies.com/",
+    "description": "Hochwertiges Zubehör zur Optimierung gewerblicher Pressvorgänge56."
+   },
+   {
+    "name": "RosinTEK",
+    "url": "https://rosin-tek.com/",
+    "description": "Entwicklung robuster mechanischer und hydraulischer Presssysteme für Labore58."
+   },
+   {
+    "name": "Punch Extracts",
+    "url": "https://punchextracts.com/products/",
+    "description": "Spezialisierte Extraktionsmarke mit Fokus auf unverschnittene, terpenechte Konzentrate59."
+   },
+   {
+    "name": "Papa's Select (Papa & Barkley)",
+    "url": "https://www.papaandbarkley.com/products/live-rosin",
+    "description": "Vielfach ausgezeichnete Marke für lösungsmittelfreie Premium-Extrakte61."
+   },
+   {
+    "name": "Grow Sciences",
+    "url": "https://growsciences.com/solventless-rosin-extracts/",
+    "description": "Wissenschaftlich begleitete Extraktionsmarke ohne chemische Zusatzstoffe49."
+   },
+   {
+    "name": "Frenchy Cannoli DIY",
+    "url": "https://frenchycannoli.com/diy",
+    "description": "Bildungsplattform und Archiv des verstorbenen Meister-Hashishins zur Bewahrung traditioneller Techniken48."
+   }
+  ]
+ },
+ {
+  "category": "Edibles & Infused",
+  "links": [
+   {
+    "name": "Kiva Confections",
+    "url": "https://www.kivaconfections.com/products",
+    "description": "Handwerklich hergestellte Premium-Schokoladen, Gummibärchen, Mints und Live Rosin Chews64."
+   },
+   {
+    "name": "Wyld / Wyld CBD",
+    "url": "https://wyldcbd.com/pages/wholesale",
+    "description": "Marktführer bei pektinbasierten, temperaturstabilen Echtfrucht-Gummis65."
+   },
+   {
+    "name": "Wana Brands",
+    "url": "https://www.wanabrands.com/",
+    "description": "Wissenschaftlich fundierte Formulierungen mit patentiertem, schnellem Wirkeintritt65."
+   },
+   {
+    "name": "Azuca",
+    "url": "https://azuca.co/wholesale/",
+    "description": "Pionier wasserlöslicher Nano-Inusionstechnologien für die Lebensmittelindustrie66."
+   },
+   {
+    "name": "Pecos Valley Production",
+    "url": "https://pecosvalleyproduction.com/find-pecos-valley-production-wholesale-on-leaflink/",
+    "description": "Großflächiger Anbau und industrielle Edibles-Produktion69."
+   }
+  ]
+ }
+]
