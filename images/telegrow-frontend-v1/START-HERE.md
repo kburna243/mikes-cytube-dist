@@ -11,15 +11,7 @@ Stand: 29. November 2026.
 | Admin | Rolle `admin` | `/admin/*` |
 | Kitchen | alle ab 18, ohne Konto | `/kitchen/*` |
 
-Gebaut wird **in fünf Sprints** (0 bis 4). Jeder Sprint ist ein eigener, abgeschlossener Auftrag. **Arbeite immer nur den Sprint ab, der dir gegeben wird.**
-
-| Sprint | Inhalt |
-|---|---|
-| 0 | Gerüst: Vite-Projekt, Design-System, App-Rahmen mit allen vier Welten, API-Client mit Live- und Demo-Modus, Altersabfrage |
-| 1 | Besucher · Daten: Startseite, Strains, Konzentrate, Clubs, Events |
-| 2 | Besucher · Inhalte: News, Wissen (Links), Forum, Shop, Download, Support |
-| 3 | Grower-App: Hub, Zelte, Klima, Grow-Tagebuch, Konto |
-| 4 | Admin und Kitchen |
+Gebaut wird **in Runden**. Runde 1 legt das Fundament: Design-System, Rahmen und **alle Seiten aller Bereiche** mit Beispieldaten. Die folgenden Runden schärfen je einen Schwerpunkt nach (`RUNDEN.md`). Der Auftrag für Runde 1 steht vollständig in `ARENA-PROMPT.md`; die übrigen Dateien hier sind die ausführliche Fassung zum Nachlesen.
 
 ## Lesereihenfolge
 
@@ -29,8 +21,8 @@ Gebaut wird **in fünf Sprints** (0 bis 4). Jeder Sprint ist ein eigener, abgesc
 4. `contracts/API.md`: alle Backend-Endpunkte nach Welt, mit Login-Pflicht. Dazu `contracts/types.ts` (Datentypen) und `contracts/api.ts` (bisheriger Client, **nur als Referenz**, siehe dort)
 5. `fixtures/README.md`: Beispieldaten für den Demo-Modus
 6. `examples/README.md`: übernehmbarer Code aus dem Bestand (Dosierungsrechner der Kitchen)
-7. `sprints/SPRINT-<n>.md`: der aktuelle Auftrag
-8. `PRUEFUNG.md`: gilt am Ende **jedes** Sprints
+7. `ARENA-PROMPT.md`: Auftrag Runde 1, `RUNDEN.md`: Folgerunden
+8. `PRUEFUNG.md`: was nach den Runden geprüft wird
 
 ## Rohdateien
 
@@ -44,7 +36,6 @@ Gebaut wird **in fünf Sprints** (0 bis 4). Jeder Sprint ist ein eigener, abgesc
 2. **Alle Daten kommen über einen einzigen API-Client** (`src/api/`). Komponenten rufen nie selbst `fetch` auf. Der Demo-Modus ist ein ausdrücklicher Schalter und überall sichtbar.
 3. **Rechtlich sauber.** Altersabfrage 18+ vor allen Inhalten, keine Konsumwerbung (KCanG § 6), keine Heilversprechen, Schriften nur lokal, keine Tracker, kein externes CDN.
 
-## Lieferung je Sprint
+## Lieferung je Runde
 
-- Lauffähiges Projekt: `npm install`, `npm run dev`, `npm run build`, `npm test`, `npm run typecheck`, `npm run lint:rules` laufen fehlerfrei. **npm, nicht bun.**
-- `SPRINT-<n>-BERICHT.md` im Projektwurzelordner: was gebaut wurde, was echt ist, was Demo ist, welche Prüfungen aus `PRUEFUNG.md` bestanden sind, was offen bleibt. Befehle, die du nicht ausführen konntest, stehen dort als „nicht ausgeführt“, nie mit erfundener Ausgabe. Nach jedem Sprint führen wir alle Befehle selbst aus.
+Ein lauffähiges Projekt in der Arena-Vorschau. Nach jeder Runde prüft Claude den Stand lokal (Build, Typen, Konsole, Netzwerk, Darstellung) und liefert die Rückmeldung für die nächste Runde.

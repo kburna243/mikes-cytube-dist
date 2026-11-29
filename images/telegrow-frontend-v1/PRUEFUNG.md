@@ -1,6 +1,6 @@
-# Prüfung am Ende jedes Sprints
+# Prüfung
 
-Im `SPRINT-<n>-BERICHT.md` steht je Punkt **bestanden** oder **offen + Grund**, bei Befehlen mit der tatsächlichen Ausgabe (gekürzt ist in Ordnung). Kannst du Befehle nicht ausführen, schreib „nicht ausgeführt“. Erfinde keine Ausgaben.
+Arena kann keine Befehle ausführen. Claude prüft nach jeder Runde den heruntergeladenen Stand gegen die Gestaltungs-, Ehrlichkeits- und Rechtspunkte unten und baut nach der letzten Runde Tests und Lint-Regeln ins Projekt ein. Die Befehle gelten dann für das Projekt im Repo.
 
 ## Befehle
 

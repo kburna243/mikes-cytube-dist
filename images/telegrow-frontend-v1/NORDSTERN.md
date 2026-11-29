@@ -6,7 +6,7 @@ TeleGrow hilft Menschen in Deutschland, **legal, sicher und gut** zu Hause Canna
 
 **Besucher** (ohne Konto): Jemand will wissen, welche Sorte zu seinem Zelt passt, wo der nächste Anbauverein ist oder welche Messe ansteht. Er sucht, filtert, vergleicht und kommt wieder. Wichtig sind schnelle Suche, gute Filter und klare Quellenangaben.
 - Strain-Datenbank (rund 37.800 Sorten, Quelle Seedfinder, teils lückenhaft), Konzentrate, Anbauvereinigungen, Events
-- News, Wissen (kuratierte Links), Forum (lesen ohne Konto, schreiben mit Konto), Shop (Zubehör, Anfragen statt Kasse, siehe Sprint 2), Download der Apps, Support
+- News, Wissen (kuratierte Links), Forum (lesen ohne Konto, schreiben mit Konto), Shop (Zubehör, Anfragen statt Kasse), Download der Apps, Support
 
 **Grower** (mit Konto): Jemand hat ein oder mehrere Zelte, Sensoren und will wissen, ob alles im grünen Bereich ist. Er schaut morgens kurz aufs Handy.
 - Hub: Status aller Zelte auf einen Blick (Temperatur, Luftfeuchte, VPD, CO₂ mit Zielbereich)
