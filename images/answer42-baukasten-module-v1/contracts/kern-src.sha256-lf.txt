@@ -1,4 +1,0 @@
-1a4152d16828ecca07ff7934abe4bdfd1b6854e6c3a04d160c046fbfff08d1c1  module-contract.define.ts
-c76b411acd64b536d4c19305028d8ae691cc132bb97977c4982d441730ad24e1  module-contract.registry.ts
-92d821e6d29de5224b58bf57132cbab756cec16119e2ab1ee9f050967c1a0c48  module-contract.types.ts
-6e9a77ecec639b7312443169fedd3003291c2d0f43949cd092ef19518974c975  module-contract.validation.ts

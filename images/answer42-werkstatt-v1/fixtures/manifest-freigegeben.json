@@ -1,8 +1,0 @@
-{
-  "format": "answer42-brand-package",
-  "formatVersion": 1,
-  "brand": { "id": "lichtung", "name": "Lichtung" },
-  "version": "1.0.0",
-  "release": { "status": "freigegeben", "by": "Demo-Freigabe (fiktiv)", "at": "2026-11-20" },
-  "source": { "tool": "Answer42 Markenwerkstatt", "exportedAt": "2026-11-20T10:00:00Z" }
-}
