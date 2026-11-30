@@ -34,3 +34,12 @@ Alle Regeln aus Runde 1 gelten weiter (Altersabfrage, keine erfundenen Werte, De
 | 5 | Querschnitt: Barrierefreiheit, Leer- und Fehlerzustände, Mobil-Feinschliff, Übergänge |
 
 Danach übernimmt Claude den Stand ins Repo, schaltet die API-Schicht auf live (`/api/...` des Backends) und baut die Prüfungen aus `PRUEFUNG.md` (Tests, Lint-Regeln).
+
+## Tatsächlicher Verlauf
+
+| Runde | Ergebnis |
+|---|---|
+| 1 | Fundament, Variante B gewählt |
+| 2 | Premium-Oberfläche (`ARENA-PROMPT-RUNDE2.md`) |
+| 3 | Lokal mit impeccable: Bildwelt aus `assets/bildwelt/`, Stand in `stand-runde3/` |
+| 4 | Erlebnis: interaktive Visualisierungen (`ARENA-PROMPT-RUNDE4.md`) |
