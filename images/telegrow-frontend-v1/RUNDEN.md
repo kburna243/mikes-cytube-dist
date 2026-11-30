@@ -42,4 +42,4 @@ Danach übernimmt Claude den Stand ins Repo, schaltet die API-Schicht auf live (
 | 1 | Fundament, Variante B gewählt |
 | 2 | Premium-Oberfläche (`ARENA-PROMPT-RUNDE2.md`) |
 | 3 | Lokal mit impeccable: Bildwelt aus `assets/bildwelt/`, Stand in `stand-runde3/` |
-| 4 | Erlebnis: interaktive Visualisierungen (`ARENA-PROMPT-RUNDE4.md`) |
+| 4 | Erlebnis (`ARENA-PROMPT-RUNDE4.md`): B als Basis, Ideen aus A lokal eingebaut, Stand in `stand-runde4/` |

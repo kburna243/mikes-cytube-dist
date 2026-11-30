@@ -44,7 +44,7 @@ const categoryRules: Array<[RegExp, ImageName | ImageName[]]> = [
   [/hash|rosin|extraction|equipment/i, "wissenschaft"],
   [/edible|infus|kitchen|küche/i, "kitchen"],
   [/report|communit|forum/i, "community-forum"],
-  [/nährstoff|naehrstoff|nutrient|wasser|water|ph|ec/i, "wasser-naehrstoffe"],
+  [/nährstoff|naehrstoff|nutrient|wasser|water|\bph\b|\bec\b/i, "wasser-naehrstoffe"],
   [/grow|anbau/i, ["news-grow", "zelt", "wasser-naehrstoffe", "hardware-led"]],
 ];
 
